@@ -1,0 +1,62 @@
+# Custom plugins for Sublime Text
+
+## Installation
+- Put inside a subfolder at `[ConfigRoot]/Packages/`
+- Assign a command or a shortcut in `Packages/User/Default.sublime-commands` or `Packages/User/Default.sublime-keymap`, like
+  - `{ "command": "close_no_save", "caption": "Close Without Saving" },`
+  - `{ "keys": ["f4"], "command": "close_no_save" },`
+
+- `add_selection_aside` - Adds selection cursor 1 position to the right of the current cursor position
+- `clone_file_scroll_line` - Clones current view and scrolls to the selected line
+- `close_all_no_save` - Closes all tabs without saving
+- `close_no_save` - Closes tab without saving
+- `convert_docstring` - Converts selected Python comments to a docstring block
+- `copy_filename` - Copies current view file path
+- `copy_line_nofeed` - Copies current line without the newline character
+- `copy_parent_folder_path` - Copies current file folder path
+- `create_files_from_clipboard` - Creates empty files from the list contained in the clipboard
+- `create_folders_from_selection` - Creates folders from the current view
+- `create_plugin` - Creates a new Sublime Text plugin from a template
+- `custom_open_file` - Opens a file by its path and scrolls to a specified line
+- `find_duplicated_lines` - Finds duplicated lines in the current view
+- `fix_encoding` - Fixes encoding of the selected text
+- `fix_tab_indents` - Fixes mixed indents that use tabs and spaces
+- `format_path` - Replaces \ with \\ for Windows file paths
+- `generate_java_from_template` - Creates Java classes from a template
+- `generate_java_getters` - Creates Java getters and setters based on a list of variables
+- `generate_lines` - Creates numbered lines with a static prefix
+- `get_method_call_signature` - Extracts a method call expression based on its definition
+- `get_open_tabs_path` - Collects all file paths of the current open tabs and writes the result to the current view
+- `get_unicode_from_selection` - Converts the selected string to Unicode codepoints and writes the result to a new view
+- `indent_one` - Indents by one space
+- `invert_path_separator` - Replaces \ with / in file paths
+- `json_formatter` - Formats Python JSON (dicts, or json with single quotes)
+- `list_projects` - Shows a list with projects defined in a text file
+- `open_all_files` - Opens all files from a folder
+- `open_all_files_in_project` - Opens all files from the current project
+- `open_files_from_clipboard` - Opens files from the clipboard
+- `open_project_in_new_window` - Opens current project in a new window
+- `open_terminal` - Opens the project path in a terminal
+- `paste_with_commas` - Combines multiple lines from the clipboard with commas, and writes the resulting line to the current view
+- `remove_opened_files` - Removes files linked to the opened tabs
+- `reorder_filenames` - Orders file names prepending them with positional numbers
+- `replace_selected_lines` - Replaces text within the selected lines
+- `run_current_plugin` - Runs a plugin defined by the currently opened Python plugin code file
+- `scroll_lines_fixed` - Scrolls the current view by a specified number of lines
+- `select_text_from_clipboard` - Selects text from the clipboard in the current view
+- `separate_variable` - Separates variable declaration from its usage
+- `set_custom_encoding` - Sets custom encoding for the current view
+- `set_tab_size` - Sets tab indent size
+- `show_file_path` - Shows current file path in the bottom panel
+- `show_scope` - Shows the scope of the selected text that corresponds to the Sublime Text schema definitions
+- `side_bar_open_all` - Opens all files in selected folder from the sidebar
+- `subtract_lines_in_view` - Obtains a difference of the lines between 2 blocks inside the current view
+- `subtract_lines_with_next_tab` - Subtracts lines of the current tab and the next tab and writes the result to a new tab
+- `title_case_toggle` - Toggles case of the first letter
+- `toggle_command_mode` - Toggles vim-like input mode
+- `toggle_eachline_comment` - Adds/removes comments for each line in selection
+- `unindent_resursive` - Unindents multilevel lines preserving the relative sublevel indentations
+- `url_from_title` - Creates URL from article title
+- `view_as_hex` - Converts the text from the current view to the corresponding hex codepoints
+- `wrap_urls` - Wraps each line in the current view with an HTML link using link number as the title
+- `wrap_urls_title` - Creates HTML links from title-URL pairs
