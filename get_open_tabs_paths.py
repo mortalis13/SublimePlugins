@@ -3,7 +3,7 @@ Collects all file paths of the current open tabs and writes the result to the cu
 """
 import sublime_plugin
 
-class GetOpenTabsPathCommand(sublime_plugin.TextCommand):
+class GetOpenTabsPathsCommand(sublime_plugin.TextCommand):
   def run(self, edit):
     view = self.view
     views = view.window().views()

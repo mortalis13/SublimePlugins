@@ -28,7 +28,7 @@
 - `generate_java_getters` - Creates Java getters and setters based on a list of variables
 - `generate_lines` - Creates numbered lines with a static prefix
 - `get_method_call_signature` - Extracts a method call expression based on its definition
-- `get_open_tabs_path` - Collects all file paths of the current open tabs and writes the result to the current view
+- `get_open_tabs_paths` - Collects all file paths of the current open tabs and writes the result to the current view
 - `get_unicode_from_selection` - Converts the selected string to Unicode codepoints and writes the result to a new view
 - `indent_one` - Indents by one space
 - `invert_path_separator` - Replaces \ with / in file paths
