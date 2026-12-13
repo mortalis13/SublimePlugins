@@ -62,3 +62,11 @@
 - `view_as_hex` - Converts the text from the current view to the corresponding hex codepoints
 - `wrap_urls` - Wraps each line in the current view with an HTML link using link number as the title
 - `wrap_urls_title` - Creates HTML links from title-URL pairs
+
+## Plugins Projects and Forks
+- [CopilotSublime](https://github.com/mortalis13/CopilotSublime) - AI integration
+- [NorberTheme](https://github.com/mortalis13/NorberTheme-Sublime) - Theme for Sublime Text and Sublime Merge
+- [SublimePrettyJson](https://github.com/mortalis13/SublimePrettyJson) - JSON formatter
+- [ADBView](https://github.com/mortalis13/ADBView) - Android Logcat viewer
+- [SublimeGremlins](https://github.com/mortalis13/SublimeGremlins) - Visualizer of non-standard whitespace characters
+- [CharacterTable](https://github.com/mortalis13/CharacterTable_Forked-Sublime) - Unicode characters selection
