@@ -12,6 +12,7 @@
 - `close_all_no_save` - Closes all tabs without saving
 - `close_no_save` - Closes tab without saving
 - `convert_docstring` - Converts selected Python comments to a docstring block
+- `convert_sql` - Transforms SQL INSERT statements to UPDATE inside a selection
 - `copy_filename` - Copies current view file path
 - `copy_line_nofeed` - Copies current line without the newline character
 - `copy_parent_folder_path` - Copies current file folder path
