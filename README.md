@@ -34,6 +34,7 @@
 - `invert_path_separator` - Replaces \ with / in file paths
 - `json_formatter` - Formats Python JSON (dicts, or json with single quotes)
 - `list_projects` - Shows a list with projects defined in a text file
+- `markdown_links_to_html` - Converts a link from Markdown to HTML element
 - `open_all_files` - Opens all files from a folder
 - `open_all_files_in_project` - Opens all files from the current project
 - `open_files_from_clipboard` - Opens files from the clipboard
