@@ -6,6 +6,7 @@
   - `{ "command": "close_no_save", "caption": "Close Without Saving" },`
   - `{ "keys": ["f4"], "command": "close_no_save" },`
 
+## Plugins
 - `add_selection_aside` - Adds selection cursor 1 position to the right of the current cursor position
 - `clone_file_scroll_line` - Clones current view and scrolls to the selected line
 - `close_all_no_save` - Closes all tabs without saving
