@@ -1,34 +1,35 @@
 """
 Unindents multilevel lines preserving the relative sublevel indentations
 Example test block:
-                      <div class="form-group col-md-3">',
-                          <label for="building" class="control-label">',
-                              <s:message code="app.label.building" />',
-                          </label>',
-                          <div class="controls">',
-                              <f:select path="building.id" id="building" cssClass="form-control">',
-                                  <f:option value="" label="${labelSelect}" />',
-                                  <f:options items="${buildingList}" itemValue="id"  itemLabel="name" />',
-                              </f:select>',
-                          </div>',
-                      </div>',
+    <div class="form-group col-md-3">
+        <label for="building" class="control-label">
+            <s:message code="app.label.building" />
+        </label>
+        <div class="controls">
+            <f:select path="building.id" id="building" cssClass="form-control">
+                <f:option value="" label="${labelSelect}" />
+                <f:options items="${buildingList}" itemValue="id"  itemLabel="name" />
+            </f:select>
+        </div>
+    </div>
 """
 import sublime_plugin
 import re
 
-class UnindentResursiveCommand(sublime_plugin.TextCommand):
-  def run(self, edit, tabs):
-    self.tabs = tabs
+class UnindentRecursiveCommand(sublime_plugin.TextCommand):
+  def run(self, edit, use_tabs):
+    self.use_tabs = use_tabs
+    self.app_tab_size = self.view.settings().get('tab_size')
+    
     delta = 2
     start_tab_size = 4
-    self.app_tab_size = self.view.settings().get('tab_size')
     
     view = self.view
     sel_text = view.substr(view.sel()[0])
     
     lines = sel_text.split('\n')
+
     line_start_indexes = []
-    
     for i in range(0, len(lines)):
       line = lines[i]
       if len(line.strip()) != 0:
@@ -36,6 +37,7 @@ class UnindentResursiveCommand(sublime_plugin.TextCommand):
       else:
         sti = -1
       line_start_indexes.append(sti)
+    
       
     level1_index = min_index(line_start_indexes)
     
@@ -46,8 +48,9 @@ class UnindentResursiveCommand(sublime_plugin.TextCommand):
         
         lev = (sti - level1_index) / start_tab_size + 1
         lev = int(lev)
+        
         nsti = sti - (sti - lev * delta)
-        if tabs:
+        if self.use_tabs:
           nsti = int(nsti / self.app_tab_size)
         lines[i] = line[nsti:]
     
@@ -55,11 +58,11 @@ class UnindentResursiveCommand(sublime_plugin.TextCommand):
     view.replace(edit, view.sel()[0], res)
     
   def get_start_text_index(self, text):
-    print(self.tabs)
-    if self.tabs == True:
+    if self.use_tabs:
       match = re.search(r'^\t+(\S)', text)
       if match:
         return match.start(1) * self.app_tab_size
+    
     else:
       match = re.search(r'^ +(\S)', text)
       if match:

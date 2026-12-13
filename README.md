@@ -57,7 +57,7 @@
 - `title_case_toggle` - Toggles case of the first letter
 - `toggle_command_mode` - Toggles vim-like input mode
 - `toggle_eachline_comment` - Adds/removes comments for each line in selection
-- `unindent_resursive` - Unindents multilevel lines preserving the relative sublevel indentations
+- `unindent_recursive` - Unindents multilevel lines preserving the relative sublevel indentations
 - `url_from_title` - Creates URL from article title
 - `view_as_hex` - Converts the text from the current view to the corresponding hex codepoints
 - `wrap_urls` - Wraps each line in the current view with an HTML link using link number as the title
