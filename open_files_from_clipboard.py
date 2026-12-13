@@ -1,6 +1,6 @@
-'''
+"""
 Opens files from the clipboard
-'''
+"""
 import sublime, sublime_plugin
 import os
 

@@ -1,7 +1,7 @@
-'''
+"""
 Scrolls the current view by a specified number of lines
 Works as the builtin scroll_lines command, but without moving the cursor when it goes out of the visible area
-'''
+"""
 import sublime_plugin
 
 class ScrollLinesFixedCommand(sublime_plugin.TextCommand):

@@ -1,6 +1,6 @@
-'''
+"""
 Fixes encoding of the selected text
-'''
+"""
 import sublime, sublime_plugin
 
 class FixEncodingCommand(sublime_plugin.TextCommand):

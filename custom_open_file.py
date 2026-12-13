@@ -1,6 +1,6 @@
-'''
+"""
 Opens a file by its path and scrolls to a specified line
-'''
+"""
 import sublime_plugin
 import os
 

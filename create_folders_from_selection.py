@@ -1,10 +1,10 @@
-'''
+"""
 Creates folders from the current view following to the format:
   destination path
   folder_name_1
   folder_name_2
   ...
-'''
+"""
 import sublime, sublime_plugin
 import os
 

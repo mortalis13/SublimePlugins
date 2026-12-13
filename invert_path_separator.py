@@ -1,6 +1,6 @@
-'''
+"""
 Replaces \ with / in file paths
-'''
+"""
 import sublime, sublime_plugin
 
 class InvertPathSeparatorCommand(sublime_plugin.TextCommand):

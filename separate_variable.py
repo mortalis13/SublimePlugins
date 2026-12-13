@@ -1,6 +1,6 @@
-'''
+"""
 Separates variable declaration from its usage
-'''
+"""
 import sublime, sublime_plugin
 
 from user_modules.general_functions import *

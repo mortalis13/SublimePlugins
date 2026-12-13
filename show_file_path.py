@@ -1,6 +1,6 @@
-'''
+"""
 Shows current file path in the bottom panel
-'''
+"""
 import sublime, sublime_plugin
 import os
  

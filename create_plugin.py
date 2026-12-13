@@ -1,9 +1,9 @@
-'''
+"""
 Creates a new Sublime Text plugin from a template
 Places new plugin to /Packages/user_plugins/plugin_name.py,
 Adds a new command to /Packages/User/Default.sublime-commands with a readable name
 The new command can be called from the Command Palette by its full name
-'''
+"""
 import sublime_plugin
 import os
 import re

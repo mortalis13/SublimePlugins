@@ -1,6 +1,6 @@
-'''
-Finds duplicated lines in the current view
-'''
+"""
+Finds duplicated lines in the current view and writes the result to a new tab
+"""
 import sublime, sublime_plugin
 
 class FindDuplicatedLinesCommand(sublime_plugin.TextCommand):

@@ -1,7 +1,7 @@
-'''
+"""
 Subtracts lines of the current tab and the next tab and writes the result to a new tab
 `direction` = [0, 1, 2] => [all, a-b, b-a]
-'''
+"""
 import sublime, sublime_plugin
 
 class SubtractLinesWithNextTabCommand(sublime_plugin.TextCommand):

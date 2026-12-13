@@ -1,4 +1,4 @@
-'''
+"""
 Unindents multilevel lines preserving the relative sublevel indentations
 Example test block:
                       <div class="form-group col-md-3">',
@@ -12,7 +12,7 @@ Example test block:
                               </f:select>',
                           </div>',
                       </div>',
-'''
+"""
 import sublime_plugin
 import re
 

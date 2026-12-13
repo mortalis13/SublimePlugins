@@ -1,6 +1,6 @@
-'''
+"""
 Creates empty files from the list contained in the clipboard
-'''
+"""
 import sublime, sublime_plugin
 import os
 import sys

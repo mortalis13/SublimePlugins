@@ -1,6 +1,6 @@
-'''
+"""
 Shows the scope of the selected text that corresponds to the Sublime Text schema definitions
-'''
+"""
 import sublime_plugin
 
 class ShowScopeCommand(sublime_plugin.TextCommand):

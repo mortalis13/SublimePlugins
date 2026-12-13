@@ -1,7 +1,7 @@
-'''
+"""
 Fixes mixed indents that use tabs and spaces
 Sets tab_size to a specified value, then converts tabs to spaces
-'''
+"""
 import sublime_plugin
 
 class FixTabIndentsCommand(sublime_plugin.TextCommand):

@@ -1,8 +1,8 @@
-'''
+"""
 Shows a list with projects defined in a text file
 The file contains a list of project folders paths or paths to a .sublime-project file
 Selecting an item from the list opens a new project window
-'''
+"""
 import sublime, sublime_plugin
 import subprocess
 

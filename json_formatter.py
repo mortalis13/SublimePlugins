@@ -1,6 +1,6 @@
-'''
+"""
 Formats Python JSON (dicts, or json with single quotes)
-'''
+"""
 import sublime, sublime_plugin
 import json
 import ast

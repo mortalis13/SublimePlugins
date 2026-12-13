@@ -1,6 +1,6 @@
-'''
+"""
 Opens all files from the current project
-'''
+"""
 import sublime, sublime_plugin
 import os
 from pathlib import Path

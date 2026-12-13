@@ -1,4 +1,4 @@
-'''
+"""
 Orders file names (text lines) prepending them with positional numbers
 Usage:
   Create a list of file names to order
@@ -7,7 +7,7 @@ Usage:
   Run this command to see the original list lines prefixed with numbers
   Remove the duplicated list
   The final list can be used for renaming unordered files
-'''
+"""
 import sublime, sublime_plugin
 
 class ReorderFilenamesCommand(sublime_plugin.TextCommand):

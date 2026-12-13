@@ -1,23 +1,23 @@
-'''
+"""
 Creates Java getters and setters based on a list of variables
-'''
+"""
 import sublime, sublime_plugin
 import traceback
 
 from user_modules.general_functions import *
 from user_modules.file_system_functions import *
 
-setterTemplate = """
+setterTemplate = '''
 public void set%s(%s %s) {
   this.%s = %s;
 }
-"""
+'''
 
-getterTemplate = """
+getterTemplate = '''
 public %s get%s() {
   return %s;
 }
-"""
+'''
 
 class GenerateJavaGettersCommand(sublime_plugin.TextCommand):
   def run(self, edit):

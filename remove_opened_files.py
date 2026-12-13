@@ -1,6 +1,6 @@
-'''
+"""
 Removes files linked to the opened tabs
-'''
+"""
 import sublime_plugin
 import os
 

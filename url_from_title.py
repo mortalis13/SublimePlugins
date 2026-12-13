@@ -1,7 +1,7 @@
-'''
+"""
 Creates URL from article title
 (replaces spaces with dashes)
-'''
+"""
 import sublime, sublime_plugin
 
 class UrlFromTitleCommand(sublime_plugin.TextCommand):

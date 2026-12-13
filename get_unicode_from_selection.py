@@ -1,6 +1,6 @@
-'''
+"""
 Converts the selected string to Unicode codepoints and writes the result to a new view
-'''
+"""
 import sublime_plugin
 
 def to_hex(s):

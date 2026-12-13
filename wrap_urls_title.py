@@ -1,4 +1,4 @@
-'''
+"""
 Creates HTML links from title-URL pairs
 Format:
   <title>
@@ -6,7 +6,7 @@ Format:
   
   <title>
   <link>
-'''
+"""
 import sublime, sublime_plugin
 
 class WrapUrlsTitleCommand(sublime_plugin.TextCommand):

@@ -1,6 +1,6 @@
-'''
+"""
 Wraps each line in the current view with an HTML link using link number as the title
-'''
+"""
 import sublime, sublime_plugin
 
 class WrapUrlsCommand(sublime_plugin.TextCommand):

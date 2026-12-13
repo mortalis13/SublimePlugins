@@ -1,6 +1,6 @@
-'''
+"""
 Runs a plugin defined by the currently opened Python plugin code file
-'''
+"""
 import sublime_plugin
 import os
 

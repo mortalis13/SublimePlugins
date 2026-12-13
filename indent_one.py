@@ -1,6 +1,6 @@
-'''
+"""
 Indents by one space
-'''
+"""
 import sublime, sublime_plugin
 
 class IndentOneCommand(sublime_plugin.TextCommand):

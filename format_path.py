@@ -1,6 +1,6 @@
-'''
+"""
 Replaces \ with \\ for Windows file paths
-'''
+"""
 import sublime, sublime_plugin
 
 class FormatPathCommand(sublime_plugin.TextCommand):

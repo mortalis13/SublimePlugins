@@ -1,6 +1,6 @@
-'''
+"""
 Creates Java classes from a template
-'''
+"""
 import sublime, sublime_plugin
 
 TEMPLATE = '''

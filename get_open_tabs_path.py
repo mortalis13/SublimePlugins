@@ -1,6 +1,6 @@
-'''
+"""
 Collects all file paths of the current open tabs and writes the result to the current view
-'''
+"""
 import sublime_plugin
 
 class GetOpenTabsPathCommand(sublime_plugin.TextCommand):

@@ -1,9 +1,9 @@
-'''
+"""
 Obtains a difference of the lines between 2 blocks inside the current view
 The 2 blocks of lines are separated by an empty line
 difference = block1 - block2
 `direction` = [0, 1, 2] => [all, a-b, b-a]
-'''
+"""
 import sublime, sublime_plugin
 
 class SubtractLinesInViewCommand(sublime_plugin.TextCommand):

@@ -1,6 +1,6 @@
-'''
+"""
 Opens current project in a new window
-'''
+"""
 import sublime, sublime_plugin
 import subprocess
 

@@ -1,9 +1,9 @@
-'''
+"""
 Extracts a method call expression based on its definition
 Example:
   Selected: void test_method(String param1, int param2)
   Result: test_method(param1, param2)
-'''
+"""
 import sublime, sublime_plugin
 import re
 

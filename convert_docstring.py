@@ -1,6 +1,6 @@
-'''
+"""
 Converts selected Python comments to a docstring block
-'''
+"""
 import sublime_plugin
 
 class ConvertDocstringCommand(sublime_plugin.TextCommand):
@@ -15,5 +15,5 @@ class ConvertDocstringCommand(sublime_plugin.TextCommand):
     text = view.substr(region)
     text = text.replace('# ', '')
     
-    result = f"'''\n{text.rstrip()}\n'''\n"
+    result = f'"""\n{text.rstrip()}\n"""\n'
     view.replace(edit, region, result)

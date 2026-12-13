@@ -1,6 +1,6 @@
-'''
+"""
 Opens all files in selected folder from the sidebar
-'''
+"""
 import sublime_plugin
 
 from user_modules.file_system_functions import *

@@ -1,6 +1,6 @@
-'''
+"""
 Toggles case of the first letter
-'''
+"""
 import sublime, sublime_plugin
 
 class TitleCaseToggleCommand(sublime_plugin.TextCommand):

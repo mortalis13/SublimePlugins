@@ -1,9 +1,9 @@
-'''
+"""
 Opens the project path in a terminal
 Usage:
 {"keys": ["f10"], "command": "open_terminal", "args": {"cmd": "cmd.exe"}},
 {"keys": ["ctrl+f10"], "command": "open_terminal", "args": {"cmd": "c:/windows-terminal/wt.exe --window last new-tab -d"}},
-'''
+"""
 import sublime_plugin
 
 import os

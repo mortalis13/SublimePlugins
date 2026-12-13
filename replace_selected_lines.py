@@ -1,6 +1,6 @@
-'''
+"""
 Replaces text within the selected lines
-'''
+"""
 import sublime_plugin
 
 class ReplaceSelectedLinesCommand(sublime_plugin.TextCommand):

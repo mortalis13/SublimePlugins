@@ -1,6 +1,6 @@
-'''
+"""
 Sets custom encoding for the current view
-'''
+"""
 import sublime_plugin
   
 class SetCustomEncodingCommand(sublime_plugin.TextCommand):

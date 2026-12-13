@@ -1,6 +1,6 @@
-'''
+"""
 Closes all tabs without saving
-'''
+"""
 import sublime_plugin
 
 class CloseAllNoSaveCommand(sublime_plugin.WindowCommand):

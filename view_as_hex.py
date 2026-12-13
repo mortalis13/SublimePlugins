@@ -1,6 +1,6 @@
-'''
+"""
 Converts the text from the current view to the corresponding hex codepoints
-'''
+"""
 import sublime, sublime_plugin
 
 class ViewAsHexCommand(sublime_plugin.TextCommand):

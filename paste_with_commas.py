@@ -1,6 +1,9 @@
-'''
+"""
 Combines multiple lines from the clipboard with commas, and writes the resulting line to the current view
-'''
+Args:
+  wrap_quotes: wraps each combined line with quotes
+  new_line: preserves line breaks between the lines
+"""
 import sublime, sublime_plugin
 
 class PasteWithCommasCommand(sublime_plugin.TextCommand):

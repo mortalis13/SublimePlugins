@@ -1,6 +1,6 @@
-'''
+"""
 Clones current view and scrolls to the selected line
-'''
+"""
 import sublime_plugin
 
 class CloneFileScrollLineCommand(sublime_plugin.TextCommand):

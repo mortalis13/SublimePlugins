@@ -1,10 +1,10 @@
-'''
+"""
 Creates numbered lines with a static prefix
 Usage:
   type a prefix: abc
   run the command and enter a numeric range: 5 20
   lines abc5 to abc 20 will be generated
-'''
+"""
 import sublime_plugin
 
 class GenerateLinesCommand(sublime_plugin.TextCommand):

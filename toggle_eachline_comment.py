@@ -1,7 +1,7 @@
-'''
+"""
 Adds/removes comments for each line in selection
 instead of commenting the entire block
-'''
+"""
 import sublime_plugin
 
 class ToggleEachlineCommentCommand(sublime_plugin.TextCommand):

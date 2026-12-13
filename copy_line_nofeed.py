@@ -1,6 +1,6 @@
-'''
+"""
 Copies current line without the newline character
-'''
+"""
 import sublime, sublime_plugin
 
 class CopyLineNofeedCommand(sublime_plugin.TextCommand):

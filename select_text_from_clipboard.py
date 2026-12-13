@@ -1,6 +1,6 @@
-'''
+"""
 Selects text from the clipboard in the current view
-'''
+"""
 import sublime, sublime_plugin
 
 class SelectTextFromClipboardCommand(sublime_plugin.TextCommand):

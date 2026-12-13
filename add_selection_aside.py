@@ -1,6 +1,6 @@
-'''
+"""
 Adds selection cursor 1 position to the right of the current cursor position
-'''
+"""
 import sublime_plugin
 
 class AddSelectionAsideCommand(sublime_plugin.TextCommand):

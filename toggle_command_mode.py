@@ -1,6 +1,6 @@
-'''
+"""
 Toggles vim-like input mode
-'''
+"""
 import sublime, sublime_plugin
 
 class ToggleCommandModeCommand(sublime_plugin.TextCommand):

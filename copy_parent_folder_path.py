@@ -1,6 +1,6 @@
-'''
+"""
 Copies current file folder path
-'''
+"""
 import sublime, sublime_plugin
 import os
 

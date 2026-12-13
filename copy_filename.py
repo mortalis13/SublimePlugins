@@ -1,6 +1,6 @@
-'''
+"""
 Copies current view file path
-'''
+"""
 import sublime, sublime_plugin
 import os
 import re
